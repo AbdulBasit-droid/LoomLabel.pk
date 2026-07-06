@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LOOM LABEL — Woven in Silence</title>
+<meta name="description" content="LOOM LABEL. A quiet luxury clothing house built on restraint, weight, and weave. Explore the current drop, our philosophy, and the journal.">
+
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Grain overlay -->
+<svg class="grain" xmlns="http://www.w3.org/2000/svg">
+  <filter id="noise">
+    <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+    <feColorMatrix type="saturate" values="0"></feColorMatrix>
+  </filter>
+  <rect width="100%" height="100%" filter="url(#noise)"></rect>
+</svg>
+
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- NAV -->
+<header class="site-header" id="siteHeader">
+  <div class="header-inner">
+    <a href="#home" class="logo">LOOM<span>&nbsp;LABEL</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#home" class="nav-link"><span class="nav-index">01</span>Home</a>
+      <a href="#drops" class="nav-link"><span class="nav-index">02</span>Drop</a>
+      <a href="#about" class="nav-link"><span class="nav-index">03</span>About</a>
+      <a href="#journal" class="nav-link"><span class="nav-index">04</span>Journal</a>
+      <a href="#contact" class="nav-link"><span class="nav-index">05</span>Contact</a>
+      <a href="https://wa.me/923491922546" target="_blank" rel="noopener" class="nav-cta">Enquire</a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-tag">EST. THREAD — NO. 001</div>
+  <h1 class="hero-title" data-reveal>
+    <span class="line">LOOM</span>
+    <span class="line hero-outline">LABEL</span>
+  </h1>
+  <p class="hero-sub" data-reveal>
+    Garments built the way a loom is built — thread over thread, tension held on purpose.
+    No noise. No logo shouting. Just weight, cut, and the discipline to leave things out.
+  </p>
+  <a href="#drops" class="scroll-cue" aria-label="Scroll to collection">
+    <span>Scroll</span>
+    <i></i>
+  </a>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>WOVEN IN SILENCE</span><span>·</span>
+    <span>CURRENT DROP — SS26</span><span>·</span>
+    <span>CUT TO LAST</span><span>·</span>
+    <span>NO SEASON, NO NOISE</span><span>·</span>
+    <span>WOVEN IN SILENCE</span><span>·</span>
+    <span>CURRENT DROP — SS26</span><span>·</span>
+    <span>CUT TO LAST</span><span>·</span>
+    <span>NO SEASON, NO NOISE</span><span>·</span>
+  </div>
+</div>
+
+<!-- DROPS / FEATURED -->
+<section class="drops" id="drops">
+  <div class="section-head" data-reveal>
+    <span class="eyebrow">Selected pieces</span>
+    <h2>The Current Drop</h2>
+  </div>
+
+  <div class="drop-grid">
+
+    <article class="drop-card" data-reveal>
+      <div class="drop-visual" data-pattern="1">
+        <span class="drop-swatch"></span>
+      </div>
+      <div class="drop-tag">
+        <div class="tag-row"><span>FORM</span><span>01</span></div>
+        <div class="tag-row"><span>FABRIC</span><span>HEAVY COTTON</span></div>
+        <div class="tag-row"><span>CODE</span><span>LL-OW-01</span></div>
+      </div>
+      <h3>The Overweight Shirt</h3>
+      <p>380gsm, boxed shoulder, one seam down the spine. Built to outlast the trend it ignores.</p>
+    </article>
+
+    <article class="drop-card" data-reveal>
+      <div class="drop-visual" data-pattern="2">
+        <span class="drop-swatch"></span>
+      </div>
+      <div class="drop-tag">
+        <div class="tag-row"><span>FORM</span><span>02</span></div>
+        <div class="tag-row"><span>FABRIC</span><span>WOOL BLEND</span></div>
+        <div class="tag-row"><span>CODE</span><span>LL-TR-02</span></div>
+      </div>
+      <h3>Structured Trouser</h3>
+      <p>A straight leg with a break that's designed, not accidental. Sits low, moves quiet.</p>
+    </article>
+
+    <article class="drop-card" data-reveal>
+      <div class="drop-visual" data-pattern="3">
+        <span class="drop-swatch"></span>
+      </div>
+      <div class="drop-tag">
+        <div class="tag-row"><span>FORM</span><span>03</span></div>
+        <div class="tag-row"><span>FABRIC</span><span>WAXED CANVAS</span></div>
+        <div class="tag-row"><span>CODE</span><span>LL-JK-03</span></div>
+      </div>
+      <h3>The Field Jacket</h3>
+      <p>Four pockets, zero embellishment. Ages into itself instead of falling apart.</p>
+    </article>
+
+  </div>
+
+  <div class="drop-cta" data-reveal>
+    <a href="https://wa.me/923491922546" target="_blank" rel="noopener" class="btn btn-outline">Enquire about the drop →</a>
+  </div>
+</section>
+
+<!-- PHILOSOPHY STRIP -->
+<section class="philosophy">
+  <p data-reveal>“We don't design seasons. <br> We design the thing you reach for after the season is over.”</p>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-visual" data-reveal>
+    <div class="about-frame">
+      <span class="about-mark">LL</span>
+    </div>
+  </div>
+
+  <div class="about-copy">
+    <span class="eyebrow" data-reveal>Since the first thread</span>
+    <h2 data-reveal>Made slow,<br>on purpose.</h2>
+    <p data-reveal>
+      LOOM LABEL started as a rejection of the drop calendar — the idea that a garment
+      has to be replaced before it's even worn in. We build fewer pieces, cut them heavier,
+      and finish them by hand where a machine would leave a shortcut visible.
+    </p>
+    <p data-reveal>
+      Every label sewn into a LOOM piece carries a code, not a slogan. It ties the garment
+      back to the loom it came off, the batch it belongs to, and the person who checked it
+      before it left the floor. That's the whole brand: traceable weight, nothing performative.
+    </p>
+
+    <div class="pillars">
+      <div class="pillar" data-reveal>
+        <span class="pillar-mark">Material</span>
+        <p>Heavier fabrics than the category expects. If it doesn't have weight, it doesn't ship.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="pillar-mark">Construction</span>
+        <p>Fewer seams, reinforced where the body actually moves. Built to be repaired, not replaced.</p>
+      </div>
+      <div class="pillar" data-reveal>
+        <span class="pillar-mark">Silhouette</span>
+        <p>Cut for stillness — a shape that reads the same standing, sitting, or walking away.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- JOURNAL -->
+<section class="journal" id="journal">
+  <div class="section-head" data-reveal>
+    <span class="eyebrow">Notes from the floor</span>
+    <h2>Journal</h2>
+  </div>
+
+  <div class="journal-grid">
+    <article class="journal-card" data-reveal>
+      <span class="journal-meta">CRAFT — 04 MIN READ</span>
+      <h3>What 380gsm actually feels like</h3>
+      <p>Most brands print the weight on a tag and hope you don't check. We break down why gram weight is the one spec that doesn't lie — and how to feel it through a shirt before you buy it.</p>
+      <span class="journal-link">Read the note →</span>
+    </article>
+
+    <article class="journal-card" data-reveal>
+      <span class="journal-meta">PROCESS — 06 MIN READ</span>
+      <h3>Inside a LOOM LABEL fitting</h3>
+      <p>Three rounds, one sample, zero shortcuts. A walkthrough of how a single trouser goes from pattern to production without losing the line we drew on day one.</p>
+      <span class="journal-link">Read the note →</span>
+    </article>
+
+    <article class="journal-card" data-reveal>
+      <span class="journal-meta">PHILOSOPHY — 03 MIN READ</span>
+      <h3>Why we don't do seasons</h3>
+      <p>Four collections a year trains people to stop trusting their closet. Here's the case for building a wardrobe instead of chasing a calendar.</p>
+      <span class="journal-link">Read the note →</span>
+    </article>
+
+    <article class="journal-card" data-reveal>
+      <span class="journal-meta">CARE — 05 MIN READ</span>
+      <h3>How to actually keep a heavy cotton shirt</h3>
+      <p>Wash cold, hang wet, skip the dryer. A short, unglamorous guide to making a garment last past the ten-wash mark where most fast fashion gives up.</p>
+      <span class="journal-link">Read the note →</span>
+    </article>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <div class="contact-left" data-reveal>
+      <span class="eyebrow">Get in touch</span>
+      <h2>Let's talk<br>fabric.</h2>
+      <p>Questions about sizing, a wholesale enquiry, or you just want to know when the next
+        drop lands — reach us directly. We reply ourselves, no ticket number attached.</p>
+
+      <div class="contact-methods">
+        <a href="https://wa.me/923491922546" target="_blank" rel="noopener" class="contact-method">
+          <span class="method-label">WhatsApp</span>
+          <span class="method-value">0349 1922546</span>
+        </a>
+        <a href="mailto:hello@loomlabel.com" class="contact-method">
+          <span class="method-label">Email</span>
+          <span class="method-value">hello@loomlabel.com</span>
+        </a>
+        <div class="contact-method contact-method--static">
+          <span class="method-label">Studio</span>
+          <span class="method-value">By appointment only</span>
+        </div>
+      </div>
+    </div>
+
+    <form class="contact-form" id="contactForm" data-reveal>
+      <div class="form-row">
+        <label for="name">Name</label>
+        <input type="text" id="name" name="name" required autocomplete="name">
+      </div>
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input type="email" id="email" name="email" required autocomplete="email">
+      </div>
+      <div class="form-row">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+      </div>
+      <button type="submit" class="btn btn-solid">Send message</button>
+      <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="site-footer">
+  <div class="footer-top">
+    <span class="footer-logo">LOOM LABEL</span>
+    <a href="#home" class="footer-back">Back to top ↑</a>
+  </div>
+  <div class="footer-bottom">
+    <span>© <span id="year"></span> LOOM LABEL. All garments, no gimmicks.</span>
+    <div class="footer-links">
+      <a href="https://wa.me/923491922546" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="mailto:hello@loomlabel.com">Email</a>
+      <a href="#home">Home</a>
+    </div>
+  </div>
+</footer>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/923491922546" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with LOOM LABEL on WhatsApp">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16.02 3C9.4 3 4.02 8.37 4.02 15c0 2.22.6 4.3 1.65 6.09L4 29l8.13-1.63A11.9 11.9 0 0 0 16.02 27C22.64 27 28 21.63 28 15S22.64 3 16.02 3Zm0 21.8a9.7 9.7 0 0 1-4.95-1.36l-.35-.21-4.83.97.98-4.74-.23-.36A9.75 9.75 0 1 1 25.8 15a9.8 9.8 0 0 1-9.78 9.8Zm5.36-7.32c-.29-.15-1.73-.85-2-.95-.27-.1-.46-.15-.66.15-.2.29-.76.95-.93 1.15-.17.2-.34.22-.63.07-.29-.15-1.22-.45-2.33-1.44-.86-.77-1.44-1.72-1.61-2.01-.17-.29-.02-.45.13-.6.13-.13.29-.34.44-.51.15-.17.2-.29.29-.49.1-.2.05-.37-.02-.51-.07-.15-.66-1.59-.9-2.18-.24-.57-.48-.49-.66-.5h-.56c-.2 0-.51.07-.78.37-.27.29-1.02 1-1.02 2.44s1.05 2.83 1.2 3.03c.15.2 2.06 3.15 5 4.41.7.3 1.24.48 1.67.62.7.22 1.34.19 1.84.11.56-.08 1.73-.71 1.97-1.39.24-.68.24-1.27.17-1.39-.07-.12-.26-.2-.55-.34Z"/>
+  </svg>
+</a>
+
+<script src="js/script.js"></script>
+</body>
+</html>
